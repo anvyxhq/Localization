@@ -1,8 +1,8 @@
 # Localization
 
-Instant, restart-free in-app language switching for iOS — tap a language and the
-**entire app** changes immediately. Powered by the Observation framework (iOS 17+)
-and works with both legacy `.strings` and modern **String Catalogs (`.xcstrings`)**.
+In-app language switching for iOS. When the user taps a language, the **whole app**
+changes immediately, without a restart. It uses the Observation framework (iOS 17+)
+and supports both legacy `.strings` files and **String Catalogs (`.xcstrings`)**.
 
 [![Swift](https://img.shields.io/badge/Swift-6.2+-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/iOS-17%2B-blue.svg)](https://developer.apple.com/ios/)
@@ -25,7 +25,7 @@ and works with both legacy `.strings` and modern **String Catalogs (`.xcstrings`
 .package(url: "https://github.com/anvyxhq/Localization.git", branch: "main")
 ```
 
-> The latest tagged release predates the current `Anvyx*` module names, so depend on `main` until the next tagged release.
+> The latest tagged release uses the old module names, not the `Anvyx*` names. Use the `main` branch until the next tagged release.
 
 ## Setup
 
